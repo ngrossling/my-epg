@@ -1,0 +1,829 @@
+{
+ "built": "2026-12-12T03:59:31+00:00",
+ "entries": 14593,
+ "playlist_sha1": "2633e239ead80088da67e8f09fc2440f66168796",
+ "slots": [
+  {
+   "league": "ncaaf",
+   "slot": "86",
+   "provider_name": "US: ESPN HD",
+   "result": "unmatched -> 'US: ESPN HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "01",
+   "provider_name": "Boston Celtics vs San Antonio Spurs @ Dec 11 8:00 PM :NBA  01",
+   "result": "Spurs vs Celtics (Fri 8:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "01",
+   "provider_name": "LIVE | BOS - CELTICS VS SAS - SPURS | Fri 11 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 1",
+   "result": "Spurs vs Celtics (Fri 8:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "02",
+   "provider_name": "NEXT | MEM - GRIZZLIES VS MIL - BUCKS | Sat 12 Dec 16:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2",
+   "result": "Bucks @ Grizzlies (Sat 5:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "03",
+   "provider_name": "NEXT | WAS - WIZARDS VS CHA - HORNETS | Sat 12 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 3",
+   "result": "Hornets @ Wizards (Sat 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "04",
+   "provider_name": "NEXT | PHI - 76ERS VS ORL - MAGIC | Sat 12 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 4",
+   "result": "Magic @ 76ers (Sat 7:30 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "05",
+   "provider_name": "NEXT | CLE - CAVALIERS VS GSW - WARRIORS | Sat 12 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 5",
+   "result": "Warriors @ Cavaliers (Sat 8:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "06",
+   "provider_name": "NEXT | MIA - HEAT VS NYK - KNICKS | Sat 12 Dec 19:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 6",
+   "result": "Knicks @ Heat (Sat 8:30 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "07",
+   "provider_name": "NEXT | PHX - SUNS VS MIN - TIMBERWOLVES | Sat 12 Dec 20:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 7",
+   "result": "Timberwolves @ Suns (Sat 9:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "08",
+   "provider_name": "NEXT | UTA - JAZZ VS DEN - NUGGETS | Sat 12 Dec 20:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 8",
+   "result": "Nuggets @ Jazz (Sat 9:30 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "09",
+   "provider_name": "NEXT | POR - TRAIL BLAZERS VS ATL - HAWKS | Sat 12 Dec 21:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 9",
+   "result": "Hawks @ Trail Blazers (Sat 10:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "10",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 10",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "11",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 11",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "12",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 12",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "13",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 13",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "14",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 14",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "15",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 15",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "16",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 16",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "17",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 17",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "18",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 18",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "19",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 19",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "20",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 20",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "02",
+   "provider_name": "NBA 02: Knicks (NYK) x Timberwolves (MIN) start:2025-01-18 00:20:00 stop:2025-01-18 04:20:00",
+   "result": "stale"
+  },
+  {
+   "league": "nba",
+   "slot": "03",
+   "provider_name": ":NBA  03",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "04",
+   "provider_name": ":NBA  04",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "05",
+   "provider_name": ":NBA  05",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "06",
+   "provider_name": ":NBA  06",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "07",
+   "provider_name": ":NBA  07",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "08",
+   "provider_name": ":NBA  08",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "09",
+   "provider_name": ":NBA  09",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "10",
+   "provider_name": ":NBA  10",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "11",
+   "provider_name": ":NBA  11",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "12",
+   "provider_name": ":NBA  12",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "13",
+   "provider_name": "NBA 13 :",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "14",
+   "provider_name": "NBA 14 :",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "15",
+   "provider_name": "NBA 15 :",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "03",
+   "provider_name": "NCAAM: Tennessee State vs Western Illinois @ Dec 11 7:00 PM :NCAAB  03",
+   "result": "Tennessee St @ W Illinois (Fri 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "04",
+   "provider_name": "NCAAM: Cumberland vs North Alabama @ Dec 11 7:00 PM :NCAAB  04",
+   "result": "Cumberland @ North Alabama (Fri 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "05",
+   "provider_name": "NCAAM: Army vs Columbia @ Dec 11 7:00 PM :NCAAB  05",
+   "result": "Army @ Columbia (Fri 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "06",
+   "provider_name": "NCAAM: Kentucky Christian vs Liberty @ Dec 11 7:00 PM :NCAAB  06",
+   "result": "KCU @ Liberty (Fri 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "07",
+   "provider_name": "NCAAM: South Carolina State vs Northern Kentucky @ Dec 11 7:00 PM :NCAAB  07",
+   "result": "SC State @ N Kentucky (Fri 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "08",
+   "provider_name": "NCAAM: North Carolina Central vs Drake @ Dec 11 7:30 PM :NCAAB  08",
+   "result": "NC Central @ Drake (Fri 7:30 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "09",
+   "provider_name": "NCAAM: Grand Canyon vs Memphis @ Dec 11 8:00 PM :NCAAB  09",
+   "result": "Grand Canyon @ Memphis (Fri 8:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "11",
+   "provider_name": "NCAAM: Northern Iowa vs UC Irvine @ Dec 11 10:00 PM :NCAAB  11",
+   "result": "Northern Iowa @ UC Irvine (Fri 10:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "01",
+   "provider_name": "NCAAM: Denver vs UTSA @ Dec 11 12:00 PM :NCAAB  01",
+   "result": "Denver @ UTSA (Fri 12:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "02",
+   "provider_name": "NCAAM: UTSA Postgame Press Conference @ Dec 11 2:00 PM :NCAAB  02",
+   "result": "unmatched -> 'UTSA Postgame Press Conference @ Dec 11 2:00 PM' [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "10",
+   "provider_name": ":NCAAB  10",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "12",
+   "provider_name": ":NCAAB  12",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "13",
+   "provider_name": ":NCAAB  13",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "14",
+   "provider_name": ":NCAAB  14",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "15",
+   "provider_name": ":NCAAB  15",
+   "result": "empty [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "16",
+   "provider_name": ":NCAAB  16",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "17",
+   "provider_name": ":NCAAB  17",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "18",
+   "provider_name": ":NCAAB  18",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "19",
+   "provider_name": ":NCAAB  19",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "20",
+   "provider_name": ":NCAAB  20",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "21",
+   "provider_name": ":NCAAB  21",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "22",
+   "provider_name": ":NCAAB  22",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "23",
+   "provider_name": ":NCAAB  23",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "24",
+   "provider_name": ":NCAAB  24",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "25",
+   "provider_name": ":NCAAB  25",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "26",
+   "provider_name": ":NCAAB  26",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "27",
+   "provider_name": ":NCAAB  27",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "28",
+   "provider_name": ":NCAAB  28",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "29",
+   "provider_name": ":NCAAB  29",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "30",
+   "provider_name": ":NCAAB  30",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "31",
+   "provider_name": ":NCAAB  31",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "32",
+   "provider_name": ":NCAAB  32",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "33",
+   "provider_name": ":NCAAB  33",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "34",
+   "provider_name": ":NCAAB  34",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "35",
+   "provider_name": ":NCAAB  35",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "36",
+   "provider_name": ":NCAAB  36",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "37",
+   "provider_name": ":NCAAB  37",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "38",
+   "provider_name": ":NCAAB  38",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "39",
+   "provider_name": ":NCAAB  39",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "40",
+   "provider_name": ":NCAAB  40",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "41",
+   "provider_name": ":NCAAB  41",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "42",
+   "provider_name": ":NCAAB  42",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "43",
+   "provider_name": ":NCAAB  43",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "44",
+   "provider_name": ":NCAAB  44",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "45",
+   "provider_name": ":NCAAB  45",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "46",
+   "provider_name": ":NCAAB  46",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "47",
+   "provider_name": ":NCAAB  47",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "48",
+   "provider_name": ":NCAAB  48",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "49",
+   "provider_name": ":NCAAB  49",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "50",
+   "provider_name": ":NCAAB  50",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "51",
+   "provider_name": ":NCAAB  51",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "52",
+   "provider_name": ":NCAAB  52",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "53",
+   "provider_name": ":NCAAB  53",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "54",
+   "provider_name": ":NCAAB  54",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "55",
+   "provider_name": ":NCAAB  55",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "56",
+   "provider_name": ":NCAAB  56",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "57",
+   "provider_name": ":NCAAB  57",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "58",
+   "provider_name": ":NCAAB  58",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "59",
+   "provider_name": ":NCAAB  59",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "60",
+   "provider_name": ":NCAAB  60",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "61",
+   "provider_name": ":NCAAB  61",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "62",
+   "provider_name": ":NCAAB  62",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "63",
+   "provider_name": ":NCAAB  63",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "64",
+   "provider_name": ":NCAAB  64",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "65",
+   "provider_name": ":NCAAB  65",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "66",
+   "provider_name": ":NCAAB  66",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "67",
+   "provider_name": ":NCAAB  67",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "68",
+   "provider_name": ":NCAAB  68",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "69",
+   "provider_name": ":NCAAB  69",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "70",
+   "provider_name": ":NCAAB  70",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "71",
+   "provider_name": ":NCAAB  71",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "72",
+   "provider_name": ":NCAAB  72",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "73",
+   "provider_name": ":NCAAB  73",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "74",
+   "provider_name": ":NCAAB  74",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "75",
+   "provider_name": ":NCAAB  75",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "76",
+   "provider_name": ":NCAAB  76",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "77",
+   "provider_name": ":NCAAB  77",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "78",
+   "provider_name": ":NCAAB  78",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "79",
+   "provider_name": ":NCAAB  79",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "80",
+   "provider_name": ":NCAAB  80",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "81",
+   "provider_name": ":NCAAB  81",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "82",
+   "provider_name": ":NCAAB  82",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "83",
+   "provider_name": ":NCAAB  83",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "84",
+   "provider_name": ":NCAAB  84",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "85",
+   "provider_name": ":NCAAB  85",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "86",
+   "provider_name": ":NCAAB  86",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "87",
+   "provider_name": ":NCAAB  87",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "88",
+   "provider_name": ":NCAAB  88",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "89",
+   "provider_name": ":NCAAB  89",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "90",
+   "provider_name": ":NCAAB  90",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "91",
+   "provider_name": ":NCAAB  91",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "92",
+   "provider_name": ":NCAAB  92",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "93",
+   "provider_name": ":NCAAB  93",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "94",
+   "provider_name": ":NCAAB  94",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "95",
+   "provider_name": ":NCAAB  95",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "96",
+   "provider_name": ":NCAAB  96",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "97",
+   "provider_name": ":NCAAB  97",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "98",
+   "provider_name": ":NCAAB  98",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "99",
+   "provider_name": ":NCAAB  99",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "100",
+   "provider_name": ":NCAAB  100",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "101",
+   "provider_name": ":NCAAB  101",
+   "result": "empty"
+  }
+ ]
+}
