@@ -1,0 +1,937 @@
+{
+ "built": "2027-01-02T10:59:31+00:00",
+ "entries": 14927,
+ "playlist_sha1": "5fc332e38ae65ede9bd3ca15287706994eaf04af",
+ "slots": [
+  {
+   "league": "nfl",
+   "slot": "17",
+   "provider_name": "",
+   "result": "empty"
+  },
+  {
+   "league": "nfl",
+   "slot": "4K",
+   "provider_name": "NFL   | 4k - SAT 4:30pm Commanders at Jaguars",
+   "result": "Commanders @ Jaguars (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "nfl",
+   "slot": "02",
+   "provider_name": "NFL  | 02 - SAT 4:30pm Commanders at Jaguars",
+   "result": "Commanders @ Jaguars (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "nfl",
+   "slot": "18",
+   "provider_name": "",
+   "result": "empty"
+  },
+  {
+   "league": "nfl",
+   "slot": "03",
+   "provider_name": "NFL  | 03 - SAT 8pm Chiefs at Chargers",
+   "result": "Chiefs @ Chargers (Sat 8:00 PM ET)"
+  },
+  {
+   "league": "ncaaf",
+   "slot": "86",
+   "provider_name": "US: ABC 12 (WISN) MILWAUKEE HD",
+   "result": "unmatched -> 'US: ABC 12 (WISN) MILWAUKEE HD'"
+  },
+  {
+   "league": "ncaaf",
+   "slot": "87",
+   "provider_name": "",
+   "result": "empty"
+  },
+  {
+   "league": "ncaaf",
+   "slot": "88",
+   "provider_name": "US: ABC 12 (WISN) MILWAUKEE HD",
+   "result": "unmatched -> 'US: ABC 12 (WISN) MILWAUKEE HD'"
+  },
+  {
+   "league": "ncaaf",
+   "slot": "89",
+   "provider_name": "US: CW 29 HD [KANSAS CITY]",
+   "result": "unmatched -> 'US: CW 29 HD [KANSAS CITY]'"
+  },
+  {
+   "league": "ncaaf",
+   "slot": "90",
+   "provider_name": "US: ABC 12 (WISN) MILWAUKEE HD",
+   "result": "unmatched -> 'US: ABC 12 (WISN) MILWAUKEE HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "21",
+   "provider_name": "UK: SKY SPORT PLUS ᴿᴬᵂ",
+   "result": "unmatched -> 'UK: SKY SPORT PLUS ᴿᴬᵂ'"
+  },
+  {
+   "league": "nba",
+   "slot": "22",
+   "provider_name": "NBA: NBA TV HD",
+   "result": "unmatched -> 'NBA TV HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "23",
+   "provider_name": "US: ABC 10 MiIAMI (WPLG)",
+   "result": "unmatched -> 'US: ABC 10 MiIAMI (WPLG)'"
+  },
+  {
+   "league": "nba",
+   "slot": "24",
+   "provider_name": "NBA: NBA TV HD",
+   "result": "unmatched -> 'NBA TV HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "25",
+   "provider_name": "US: SPORTSNET LA LAKERS HD",
+   "result": "unmatched -> 'US: SPORTSNET LA LAKERS HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "26",
+   "provider_name": "TV: SALT LAKE CITY, UT KJZZ IND 14 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ",
+   "result": "unmatched -> 'TV: SALT LAKE CITY, UT KJZZ IND 14 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ'"
+  },
+  {
+   "league": "nba",
+   "slot": "27",
+   "provider_name": "US: NBC SPORTS BAY AREA (A) ᴿᴬᵂ",
+   "result": "unmatched -> 'US: NBC SPORTS BAY AREA (A) ᴿᴬᵂ'"
+  },
+  {
+   "league": "nba",
+   "slot": "28",
+   "provider_name": "US: NBC SPORTS CALIFORNIA (D) ᴿᴬᵂ",
+   "result": "unmatched -> 'US: NBC SPORTS CALIFORNIA (D) ᴿᴬᵂ'"
+  },
+  {
+   "league": "nba",
+   "slot": "29",
+   "provider_name": "NBA: NBA TV HD",
+   "result": "unmatched -> 'NBA TV HD'"
+  },
+  {
+   "league": "nba",
+   "slot": "01",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 1",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "02",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 2",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "03",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 3",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "04",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 4",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "05",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 5",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "06",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 6",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "07",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 7",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "08",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 8",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "09",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 9",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "10",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 10",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "11",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 11",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "12",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 12",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "13",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 13",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "14",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 14",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "15",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 15",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "16",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 16",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "17",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 17",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "18",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 18",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "19",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 19",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "20",
+   "provider_name": "- NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 20",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "01",
+   "provider_name": "Charlotte Hornets vs Cleveland Cavaliers @ Jan 2 1:00 PM :NBA  01",
+   "result": "Cavaliers @ Hornets (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "02",
+   "provider_name": "NBA 02: Knicks (NYK) x Timberwolves (MIN) start:2025-01-18 00:20:00 stop:2025-01-18 04:20:00",
+   "result": "stale"
+  },
+  {
+   "league": "nba",
+   "slot": "03",
+   "provider_name": "Indiana Pacers vs Minnesota Timberwolves @ Jan 2 7:00 PM :NBA  03",
+   "result": "Timberwolves @ Pacers (Sat 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "04",
+   "provider_name": "New Orleans Pelicans vs Miami Heat @ Jan 2 7:00 PM :NBA  04",
+   "result": "Heat @ Pelicans (Sat 7:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "05",
+   "provider_name": "Atlanta Hawks vs Dallas Mavericks @ Jan 2 7:30 PM :NBA  05",
+   "result": "Mavericks @ Hawks (Sat 7:30 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "06",
+   "provider_name": "Chicago Bulls vs Los Angeles Lakers @ Jan 2 8:00 PM :NBA  06",
+   "result": "Lakers @ Bulls (Sat 8:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "nba",
+   "slot": "07",
+   "provider_name": "Oklahoma City Thunder vs Utah Jazz @ Jan 2 8:00 PM :NBA  07",
+   "result": "Jazz @ Thunder (Sat 8:00 PM ET)"
+  },
+  {
+   "league": "nba",
+   "slot": "08",
+   "provider_name": "Golden State Warriors vs Brooklyn Nets @ Jan 2 8:30 PM :NBA  08",
+   "result": "Nets @ Warriors (Sat 8:30 PM ET)"
+  },
+  {
+   "league": "nba",
+   "slot": "09",
+   "provider_name": "Phoenix Suns vs Sacramento Kings @ Jan 2 9:00 PM :NBA  09",
+   "result": "Kings @ Suns (Sat 9:00 PM ET)"
+  },
+  {
+   "league": "nba",
+   "slot": "10",
+   "provider_name": "Portland Trail Blazers vs Boston Celtics @ Jan 2 10:00 PM :NBA  10",
+   "result": "Celtics @ Trail Blazers (Sat 10:00 PM ET)"
+  },
+  {
+   "league": "nba",
+   "slot": "11",
+   "provider_name": ":NBA  11",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "12",
+   "provider_name": ":NBA  12",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "13",
+   "provider_name": "NBA 13 :",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "14",
+   "provider_name": "NBA 14 :",
+   "result": "empty"
+  },
+  {
+   "league": "nba",
+   "slot": "15",
+   "provider_name": "NBA 15 :",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "01",
+   "provider_name": "NCAAM: UL Monroe vs Coastal Carolina @ Jan 2 1:00 PM :NCAAB  01",
+   "result": "UL Monroe @ Coastal (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "02",
+   "provider_name": "NCAAM: Louisiana vs Georgia State @ Jan 2 1:00 PM :NCAAB  02",
+   "result": "Louisiana @ Georgia St (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "03",
+   "provider_name": "NCAAM: NJIT vs UMBC @ Jan 2 1:00 PM :NCAAB  03",
+   "result": "NJIT @ UMBC (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "04",
+   "provider_name": "NCAAM: Colgate vs Lafayette @ Jan 2 1:00 PM :NCAAB  04",
+   "result": "Colgate @ Lafayette (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "05",
+   "provider_name": "NCAAM: Chattanooga vs The Citadel @ Jan 2 1:00 PM :NCAAB  05",
+   "result": "Chattanooga @ The Citadel (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "06",
+   "provider_name": "NCAAM: VMI vs Western Carolina @ Jan 2 1:00 PM :NCAAB  06",
+   "result": "VMI @ W Carolina (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "07",
+   "provider_name": "NCAAM: South Alabama vs App State @ Jan 2 1:00 PM :NCAAB  07",
+   "result": "South Alabama @ App State (Sat 1:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "08",
+   "provider_name": "NCAAM: Austin Peay vs West Florida @ Jan 2 2:00 PM :NCAAB  08",
+   "result": "Austin Peay @ West Florida (Sat 2:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "09",
+   "provider_name": "NCAAM: Boston University vs Lehigh @ Jan 2 2:00 PM :NCAAB  09",
+   "result": "Boston U @ Lehigh (Sat 2:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "10",
+   "provider_name": ":NCAAB  10",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "11",
+   "provider_name": "NCAAM: Louisiana Tech vs Old Dominion @ Jan 2 2:00 PM :NCAAB  11",
+   "result": "Louisiana Tech @ Old Dominion (Sat 2:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "12",
+   "provider_name": "NCAAM: Ohio vs Bowling Green @ Jan 2 2:00 PM :NCAAB  12",
+   "result": "Ohio @ Bowling Green (Sat 2:00 PM ET) [+1 remembered]"
+  },
+  {
+   "league": "ncaab",
+   "slot": "13",
+   "provider_name": "NCAAM: Buffalo vs Kent State @ Jan 2 2:00 PM :NCAAB  13",
+   "result": "Buffalo @ Kent State (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "14",
+   "provider_name": "NCAAM: Troy vs James Madison @ Jan 2 2:00 PM :NCAAB  14",
+   "result": "Troy @ James Madison (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "15",
+   "provider_name": "NCAAM: UT Arlington vs Stetson @ Jan 2 2:00 PM :NCAAB  15",
+   "result": "UT Arlington @ Stetson (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "16",
+   "provider_name": "NCAAM: Eastern Kentucky vs Queens University @ Jan 2 2:00 PM :NCAAB  16",
+   "result": "E Kentucky @ Queens (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "17",
+   "provider_name": "NCAAM: Holy Cross vs American University @ Jan 2 2:00 PM :NCAAB  17",
+   "result": "Holy Cross @ American (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "18",
+   "provider_name": "NCAAM: Evansville vs Northern Iowa @ Jan 2 2:00 PM :NCAAB  18",
+   "result": "Evansville @ Northern Iowa (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "19",
+   "provider_name": "NCAAM: Western Michigan vs Akron @ Jan 2 2:00 PM :NCAAB  19",
+   "result": "W Michigan @ Akron (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "20",
+   "provider_name": "NCAAM: West Georgia vs Bellarmine @ Jan 2 2:00 PM :NCAAB  20",
+   "result": "West Georgia @ Bellarmine (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "21",
+   "provider_name": "NCAAM: Bucknell vs Navy @ Jan 2 2:00 PM :NCAAB  21",
+   "result": "Bucknell @ Navy (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "22",
+   "provider_name": "NCAAM: UTSA vs Temple @ Jan 2 2:00 PM :NCAAB  22",
+   "result": "UTSA @ Temple (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "23",
+   "provider_name": "NCAAM: Ball State vs Massachusetts @ Jan 2 2:00 PM :NCAAB  23",
+   "result": "Ball State @ UMass (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "24",
+   "provider_name": "NCAAM: Wofford vs UNC Greensboro @ Jan 2 2:00 PM :NCAAB  24",
+   "result": "Wofford @ UNC Greensboro (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "25",
+   "provider_name": "NCAAM: Middle Tennessee vs Kennesaw State @ Jan 2 2:00 PM :NCAAB  25",
+   "result": "MTSU @ Kennesaw St (Sat 2:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "26",
+   "provider_name": "NCAAM: Southern Miss vs Georgia Southern @ Jan 2 3:00 PM :NCAAB  26",
+   "result": "Southern Miss @ GA Southern (Sat 3:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "27",
+   "provider_name": "NCAAM: Southern Illinois vs Valparaiso @ Jan 2 3:00 PM :NCAAB  27",
+   "result": "S Illinois @ Valparaiso (Sat 3:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "28",
+   "provider_name": "NCAAM: Toledo vs Central Michigan @ Jan 2 3:00 PM :NCAAB  28",
+   "result": "Toledo @ C Michigan (Sat 3:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "29",
+   "provider_name": "NCAAM: Florida International vs Sam Houston @ Jan 2 3:30 PM :NCAAB  29",
+   "result": "FIU @ Sam Houston (Sat 3:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "30",
+   "provider_name": "NCAAM: Asbury vs Morehead State @ Jan 2 3:30 PM :NCAAB  30",
+   "result": "Asbury @ Morehead St (Sat 3:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "31",
+   "provider_name": "NCAAM: Saint Josephs vs George Washington @ Jan 2 4:00 PM :NCAAB  31",
+   "result": "Saint Joseph's @ G Washington (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "32",
+   "provider_name": "NCAAM: Missouri State vs New Mexico State @ Jan 2 4:00 PM :NCAAB  32",
+   "result": "Missouri St @ New Mexico St (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "33",
+   "provider_name": "NCAAM: Portland State vs Montana @ Jan 2 4:00 PM :NCAAB  33",
+   "result": "Portland St @ Montana (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "34",
+   "provider_name": "NCAAM: Utah vs UCF @ Jan 2 4:00 PM :NCAAB  34",
+   "result": "Utah @ UCF (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "35",
+   "provider_name": "NCAAM: UC Santa Barbara vs UC Riverside @ Jan 2 4:00 PM :NCAAB  35",
+   "result": "Santa Barbara @ UC Riverside (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "36",
+   "provider_name": "NCAAM: Maine vs Bryant @ Jan 2 4:00 PM :NCAAB  36",
+   "result": "Maine @ Bryant (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "37",
+   "provider_name": "NCAAM: Cal State Northridge vs Utah Valley @ Jan 2 4:00 PM :NCAAB  37",
+   "result": "CSU Northridge @ Utah Valley (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "38",
+   "provider_name": "NCAAM: Tennessee Tech vs Furman @ Jan 2 4:00 PM :NCAAB  38",
+   "result": "Tennessee Tech @ Furman (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "39",
+   "provider_name": "NCAAM: Arkansas State vs Marshall @ Jan 2 4:00 PM :NCAAB  39",
+   "result": "Arkansas St @ Marshall (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "40",
+   "provider_name": "NCAAM: Fordham vs La Salle @ Jan 2 4:00 PM :NCAAB  40",
+   "result": "Fordham @ La Salle (Sat 4:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "41",
+   "provider_name": "NCAAM: Tennessee State vs Eastern Illinois B @ Jan 2 4:30 PM :NCAAB  41",
+   "result": "Tennessee St @ E Illinois (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "42",
+   "provider_name": "NCAAM: SIU Edwardsville vs Western Illinois B @ Jan 2 4:30 PM :NCAAB  42",
+   "result": "SIUE @ W Illinois (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "43",
+   "provider_name": "NCAAM: UT Martin vs Lindenwood B @ Jan 2 4:30 PM :NCAAB  43",
+   "result": "UT Martin @ Lindenwood (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "44",
+   "provider_name": "NCAAM: Southern Indiana vs Southeast Missouri State B @ Jan 2 4:30 PM :NCAAB  44",
+   "result": "S Indiana @ SE Missouri (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "45",
+   "provider_name": "NCAAM: Incarnate Word vs Houston Christian B @ Jan 2 4:30 PM :NCAAB  45",
+   "result": "Incarnate Word @ Hou Christian (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "46",
+   "provider_name": "NCAAM: LSU New Orleans vs Northwestern State B @ Jan 2 4:30 PM :NCAAB  46",
+   "result": "LSU N Orleans @ N'Western St (Sat 4:30 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "47",
+   "provider_name": "NCAAM: Indiana State vs Illinois State @ Jan 2 5:00 PM :NCAAB  47",
+   "result": "Indiana St @ Illinois St (Sat 5:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "48",
+   "provider_name": "NCAAM: Utah Tech vs Eastern Washington @ Jan 2 5:00 PM :NCAAB  48",
+   "result": "Utah Tech @ E Washington (Sat 5:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "49",
+   "provider_name": "NCAAM: Army vs Loyola Maryland @ Jan 2 5:00 PM :NCAAB  49",
+   "result": "Army @ Loyola MD (Sat 5:00 PM ET)"
+  },
+  {
+   "league": "ncaab",
+   "slot": "50",
+   "provider_name": ":NCAAB  50",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "51",
+   "provider_name": ":NCAAB  51",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "52",
+   "provider_name": ":NCAAB  52",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "53",
+   "provider_name": ":NCAAB  53",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "54",
+   "provider_name": ":NCAAB  54",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "55",
+   "provider_name": ":NCAAB  55",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "56",
+   "provider_name": ":NCAAB  56",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "57",
+   "provider_name": ":NCAAB  57",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "58",
+   "provider_name": ":NCAAB  58",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "59",
+   "provider_name": ":NCAAB  59",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "60",
+   "provider_name": ":NCAAB  60",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "61",
+   "provider_name": ":NCAAB  61",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "62",
+   "provider_name": ":NCAAB  62",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "63",
+   "provider_name": ":NCAAB  63",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "64",
+   "provider_name": ":NCAAB  64",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "65",
+   "provider_name": ":NCAAB  65",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "66",
+   "provider_name": ":NCAAB  66",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "67",
+   "provider_name": ":NCAAB  67",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "68",
+   "provider_name": ":NCAAB  68",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "69",
+   "provider_name": ":NCAAB  69",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "70",
+   "provider_name": ":NCAAB  70",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "71",
+   "provider_name": ":NCAAB  71",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "72",
+   "provider_name": ":NCAAB  72",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "73",
+   "provider_name": ":NCAAB  73",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "74",
+   "provider_name": ":NCAAB  74",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "75",
+   "provider_name": ":NCAAB  75",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "76",
+   "provider_name": ":NCAAB  76",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "77",
+   "provider_name": ":NCAAB  77",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "78",
+   "provider_name": ":NCAAB  78",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "79",
+   "provider_name": ":NCAAB  79",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "80",
+   "provider_name": ":NCAAB  80",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "81",
+   "provider_name": ":NCAAB  81",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "82",
+   "provider_name": ":NCAAB  82",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "83",
+   "provider_name": ":NCAAB  83",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "84",
+   "provider_name": ":NCAAB  84",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "85",
+   "provider_name": ":NCAAB  85",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "86",
+   "provider_name": ":NCAAB  86",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "87",
+   "provider_name": ":NCAAB  87",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "88",
+   "provider_name": ":NCAAB  88",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "89",
+   "provider_name": ":NCAAB  89",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "90",
+   "provider_name": ":NCAAB  90",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "91",
+   "provider_name": ":NCAAB  91",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "92",
+   "provider_name": ":NCAAB  92",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "93",
+   "provider_name": ":NCAAB  93",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "94",
+   "provider_name": ":NCAAB  94",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "95",
+   "provider_name": ":NCAAB  95",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "96",
+   "provider_name": ":NCAAB  96",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "97",
+   "provider_name": ":NCAAB  97",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "98",
+   "provider_name": ":NCAAB  98",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "99",
+   "provider_name": ":NCAAB  99",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "100",
+   "provider_name": ":NCAAB  100",
+   "result": "empty"
+  },
+  {
+   "league": "ncaab",
+   "slot": "101",
+   "provider_name": ":NCAAB  101",
+   "result": "empty"
+  }
+ ]
+}
